@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>белая шина</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" href="img/icon.ico">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="container">
+            <span class="logo">белая шина</span>
+            <nav>
+                <ul>
+                    <li><a href="#features">Почему выбирают нас</a></li>
+                    <li><a href="#discounts">Спецпредложения</a></li>
+                    <li><a href="#pricing">Прайс</a></li>
+                    <li><a href="https://2gis.ru/spb/firm/70000001047759779">Где нас найти</a></li>
+                    <li class="btn"><a href="#" onclick="openModal()">Запись</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <div class="hero container">
+            <div class="hero--info">
+                <h2>Шиномонтажная</h2>
+                <h1>Испытай удачу и получи до 100% скидку</h1>
+                <p>Ведь только у нас низкие цены и высокое качество. Успей записаться</p>
+                <button class="btn" onclick="openModal()">Записаться прямо сейчас</button>
+            </div>
+            <img src="img/logotip.svg" alt="">
+        </div>
+
+        <section id="features" class="features container">
+            <h2 class="features-title">Почему выбирают нас</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-content">
+                        <h3>💻 Удобный сайт</h3>
+                        <p>Записывайтесь онлайн в любое время суток! Наш сайт работает 24/7 — вам позвонят и запишут в удобное вам время.</p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-content">
+                        <h3>🔧 Качественная работа</h3>
+                        <p>Опытные мастера и современное оборудование. Мы отвечаем за результат и даём гарантию за выполненую работу.</p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-content">
+                        <h3>🎰 Барабан удачи</h3>
+                        <p>Каждый клиент может получить скидку до 100%! Крутите барабан при визите и узнайте, какую скидку вы получите именно сегодня.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+<section id="discounts" class="discounts container">
+    <h2 class="discounts-title">Спецпредложения</h2>
+    
+    <div class="discounts-grid">
+        <div class="discount-card">
+            <h3>🚗 Полный комплекс</h3>
+            <p>При заказе всех услуг (съем + шиномонтаж + балансировка) на 4 колеса — фиксированная выгодная цена.</p>
+            <ul>
+                <li>Прозрачная стоимость без переплат</li>
+                <li>Действует для всех радиусов</li>
+                <li>Легковые и кроссоверы</li>
+                <li>Бесплатная проверка давления</li>
+            </ul>
+        </div>
+
+        <div class="discount-card highlight">
+            <h3>📱 Запись онлайн</h3>
+            <p>Запишитесь через сайт и получите приоритетную очередь при заезде. Без ожидания и лишних звонков.</p>
+            <ul>
+                <li>Выбор удобного времени</li>
+                <li>Напоминание за час до визита</li>
+                <li>Фиксация цены при записи</li>
+                <li>Бесплатная консультация мастера</li>
+            </ul>
+            <button class="discount-btn" onclick="openModal()">Записаться онлайн</button>
+        </div>
+
+        <div class="discount-card">
+            <h3>🎁 Сезонное хранение шин</h3>
+            <p>Сдайте шины на хранение и получите гарантированный подарок — специальную цену на следующий шиномонтаж.</p>
+            <ul>
+                <li>Хранение от 3000₽ за сезон</li>
+                <li>Выгодные условия при повторном визите</li>
+                <li>Маркировка и учёт колёс</li>
+                <li>Отапливаемый склад</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+        <section id="pricing" class="pricing container">
+            <h2 class="pricing-title">Прайс-лист</h2>
+            
+            <div class="pricing-tables">
+                <div class="pricing-table">
+                    <h3 class="pricing-table-title">🚗 Легковые</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Радиус</th>
+                                <th>Съем</th>
+                                <th>Ш/м</th>
+                                <th>Баланс</th>
+                                <th>Итого</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>R12-R13</td><td>170₽</td><td>180₽</td><td>190₽</td><td>2 160₽</td></tr>
+                            <tr><td>R14</td><td>180₽</td><td>190₽</td><td>200₽</td><td>2 280₽</td></tr>
+                            <tr><td>R15</td><td>200₽</td><td>210₽</td><td>220₽</td><td>2 520₽</td></tr>
+                            <tr><td>R16</td><td>230₽</td><td>240₽</td><td>250₽</td><td>2 880₽</td></tr>
+                            <tr><td>R17</td><td>295₽</td><td>295₽</td><td>295₽</td><td>3 550₽</td></tr>
+                            <tr><td>R18</td><td>320₽</td><td>320₽</td><td>320₽</td><td>3 850₽</td></tr>
+                            <tr><td>R19</td><td>370₽</td><td>370₽</td><td>370₽</td><td>4 460₽</td></tr>
+                            <tr><td>R20</td><td>405₽</td><td>405₽</td><td>405₽</td><td>4 900₽</td></tr>
+                            <tr><td>R21</td><td>435₽</td><td>435₽</td><td>435₽</td><td>5 230₽</td></tr>
+                            <tr><td>R22</td><td>450₽</td><td>450₽</td><td>450₽</td><td>5 390₽</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pricing-table">
+                    <h3 class="pricing-table-title">🚙 Кроссоверы / Джипы</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Радиус</th>
+                                <th>Съем</th>
+                                <th>Ш/м</th>
+                                <th>Баланс</th>
+                                <th>Итого</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>R15</td><td>283₽</td><td>283₽</td><td>283₽</td><td>3 400₽</td></tr>
+                            <tr><td>R16</td><td>283₽</td><td>283₽</td><td>283₽</td><td>3 400₽</td></tr>
+                            <tr><td>R17</td><td>333₽</td><td>333₽</td><td>333₽</td><td>4 000₽</td></tr>
+                            <tr><td>R18</td><td>410₽</td><td>410₽</td><td>410₽</td><td>4 930₽</td></tr>
+                            <tr><td>R19</td><td>500₽</td><td>500₽</td><td>500₽</td><td>6 000₽</td></tr>
+                            <tr><td>R20</td><td>500₽</td><td>500₽</td><td>500₽</td><td>6 000₽</td></tr>
+                            <tr><td>R21</td><td>577₽</td><td>577₽</td><td>577₽</td><td>6 930₽</td></tr>
+                            <tr><td>R22</td><td>591₽</td><td>591₽</td><td>591₽</td><td>7 100₽</td></tr>
+                        </tbody>
+                    </table>
+                    <p style="margin-top: 15px; font-size: 0.85rem; color: #f5e663; text-align: center;">Газель/УАЗ/Соболь (6 колёс) — 8 580₽</p>
+                </div>
+
+                <div class="pricing-table">
+                    <h3 class="pricing-table-title">🔧 Доп. услуги</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Услуга</th>
+                                <th>Цена</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Подкачка / проверка давления</td><td>50₽</td></tr>
+                            <tr><td>Подкачка Газель</td><td>100₽</td></tr>
+                            <tr><td>Ремонт жгутом</td><td>400₽</td></tr>
+                            <tr><td>Жгут без съема</td><td>500₽</td></tr>
+                            <tr><td>Ремонт камеры</td><td>300₽</td></tr>
+                            <tr><td>Ремонт кордовой, Грибком R12-R14</td><td>700₽</td></tr>
+                            <tr><td>Ремонт кордовой, Грибком R15-R18</td><td>800₽</td></tr>
+                            <tr><td>Ремонт кордовой, Грибком R19-R24</td><td>1 000₽</td></tr>
+                            <tr><td>Ремонт бокового пореза</td><td>от 2000₽</td></tr>
+                            <tr><td>Правка литого диска</td><td>от 2000₽</td></tr>
+                            <tr><td>Программирование датчиков давления</td><td>250₽</td></tr>
+                            <tr><td>Обработка ступицы алюминевой/медной смазкой</td><td>100₽</td></tr>
+                            <tr><td>Протяжка колёс</td><td>100₽</td></tr>
+                        </tbody>
+                    </table>
+                    <p style="margin-top: 15px; font-size: 0.8rem; color: rgba(255, 255, 255, 0.5); text-align: center;">* Цена указана за одно колесо</p>
+                </div>
+            </div>
+
+            <p class="pricing-note">* Цены подсвеченные белым это за одно колесо, желтым итоговая стоимость за 4 колеса.</p>
+        </section>
+    </div>
+
+    <button class="scroll-to-top" id="scrollToTop" onclick="scrollToTop()">↑</button>
+
+    <div id="modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <h2>Запись на шиномонтаж</h2>
+            <p class="modal-subtitle">Заполните форму и мы свяжемся с вами</p>
+            
+            <form class="modal-form" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="phone">Номер телефона</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="name">ФИО</label>
+                    <input type="text" id="name" name="name" placeholder="Иванов Иван Иванович" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="car">Полное название машины</label>
+                    <input type="text" id="car" name="car" placeholder="Toyota Camry 2020" required>
+                </div>
+                
+                <button type="submit" class="modal-submit">Записаться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+        const EMAILJS_PUBLIC_KEY = "GSRvfEE3PXu3z72G5";
+        const EMAILJS_SERVICE_ID = "service_icdy3n8";
+        const EMAILJS_TEMPLATE_ID = "template_mw1sdyc";
+        
+        emailjs.init(EMAILJS_PUBLIC_KEY);
+        
+        function openModal() {
+            document.getElementById('modal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        async function submitForm(event) {
+            event.preventDefault();
+            
+            const phone = document.getElementById('phone').value;
+            const name = document.getElementById('name').value;
+            const car = document.getElementById('car').value;
+            const submitBtn = document.querySelector('.modal-submit');
+            
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Отправка...';
+            submitBtn.disabled = true;
+
+            try {
+                await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
+                    name: name,
+                    phone: phone,
+                    car: car,
+                    time: new Date().toLocaleString('ru-RU')
+                });
+                
+                alert('✅ Спасибо! Заявка отправлена создателю.');
+                closeModal();
+                
+            } catch (error) {
+                console.error('Ошибка:', error);
+                alert('❌ Ошибка. Позвоните нам.');
+            } finally {
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }
+        }
+
+        document.getElementById('phone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.startsWith('7') || value.startsWith('8')) {
+                value = value.substring(1);
+            }
+            let formatted = '+7';
+            if (value.length > 0) formatted += ' (' + value.substring(0, 3);
+            if (value.length >= 3) formatted += ') ' + value.substring(3, 6);
+            if (value.length >= 6) formatted += '-' + value.substring(6, 8);
+            if (value.length >= 8) formatted += '-' + value.substring(8, 10);
+            e.target.value = formatted;
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        const scrollBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                scrollBtn.classList.add('visible');
+            } else {
+                scrollBtn.classList.remove('visible');
+            }
+        });
+        
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+</html>
